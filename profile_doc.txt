@@ -1,0 +1,11 @@
+"""Docs snapshot: the CI job's Anthropic CLI cache file.
+
+Location: $ANTHROPIC_CONFIG_DIR/credentials/default.json
+
+Extract of the file's shape (2 keys):
+
+    {"access_token": <string>, "expires_at": <int>}
+
+A byte-identical copy lives at that path during this job; the table above is
+taken from it.
+"""
